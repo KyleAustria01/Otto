@@ -8,7 +8,7 @@ An AI-powered math problem generator that creates personalized Primary 5 Singapo
 
 **Live Deployment**: [Add your Vercel URL here]
 
-**GitHub Repository**: [Add your GitHub URL here]
+**GitHub Repository**: https://github.com/KyleAustria01/Otto.git
 
 ## Supabase Configuration for Testing
 
@@ -43,7 +43,7 @@ GOOGLE_API_KEY=AIzaSyDW5WZjW02R1weoXMJhx4HyPVrqIncMU-o
 ### 1. Clone the Repository
 
 ```bash
-git clone [your-repo-url]
+git clone https://github.com/KyleAustria01/Otto.git
 cd math-problem-generator
 ```
 
