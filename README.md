@@ -6,7 +6,7 @@ An AI-powered math problem generator that creates personalized Primary 5 Singapo
 
 ## Live Demo
 
-**Live Deployment**: [Add your Vercel URL here]
+**Live Deployment**: https://otto-delta.vercel.app/
 
 **GitHub Repository**: https://github.com/KyleAustria01/Otto.git
 
